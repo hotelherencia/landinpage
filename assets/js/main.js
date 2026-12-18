@@ -1,172 +1,21 @@
-const siteHeader = document.querySelector('.site-header');
-const navToggle = document.querySelector('[data-nav-toggle]');
-const navLinks = document.querySelectorAll('.site-nav a');
-const revealElements = document.querySelectorAll('[data-reveal]');
-const roomCarousels = document.querySelectorAll('[data-carousel]');
+/* ==========================================================================
+   Hotel Herencia — reserva, consulta y tarifas de la portada.
+   La reserva siempre se hace en la plataforma (/reservar); aquí solo se arma el enlace.
+   El menú, los carruseles y las fotos están en interacciones.js.
+   ========================================================================== */
 const form = document.querySelector('.contact-form');
 const statusElement = form?.querySelector('[role="status"]');
 const disponibilidadEstado = form?.querySelector('[data-disponibilidad-estado]');
 const disponibilidadBoton = form?.querySelector('[data-ver-disponibilidad]');
-const submitButton = form?.querySelector('.button--submit');
+const submitButton = form?.querySelector('button[type="submit"]');
 const checkinInput = document.querySelector('#checkin');
 const checkoutInput = document.querySelector('#checkout');
 const guestsInput = document.querySelector('#guests');
 const bookingBar = document.querySelector('[data-barra-reserva]');
 const bookingBarStatus = bookingBar?.querySelector('[data-barra-estado]');
-const bookingBarLlegada = document.querySelector('#rapido-llegada');
-const bookingBarSalida = document.querySelector('#rapido-salida');
-const bookingBarPersonas = document.querySelector('#rapido-personas');
-
-function setNavOpen(isOpen) {
-    if (!siteHeader || !navToggle) {
-        return;
-    }
-
-    siteHeader.dataset.navOpen = String(isOpen);
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-}
-
-if (navToggle) {
-    navToggle.addEventListener('click', () => {
-        const isOpen = siteHeader?.dataset.navOpen === 'true';
-        setNavOpen(!isOpen);
-    });
-}
-
-navLinks.forEach((link) => {
-    link.addEventListener('click', () => setNavOpen(false));
-});
-
-/* Menú del celular: Escape lo cierra y devuelve el foco al botón. */
-document.addEventListener('keydown', (evento) => {
-    if (evento.key === 'Escape' && siteHeader?.dataset.navOpen === 'true') {
-        setNavOpen(false);
-        navToggle?.focus();
-    }
-});
-
-/* Un toque fuera del menú abierto (sobre el fondo oscurecido) lo cierra. */
-document.addEventListener('click', (evento) => {
-    if (siteHeader?.dataset.navOpen === 'true' && evento.target && !siteHeader.contains(evento.target)) {
-        setNavOpen(false);
-    }
-});
-
-/* Cabecera con borde y sombra apenas se baja de la parte superior. */
-if (siteHeader && typeof window.addEventListener === 'function') {
-    const marcarCabecera = () => siteHeader.classList.toggle('is-scrolled', window.scrollY > 8);
-    window.addEventListener('scroll', marcarCabecera, { passive: true });
-    marcarCabecera();
-}
-
-if (revealElements.length > 0) {
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach((entry) => {
-            if (!entry.isIntersecting) {
-                return;
-            }
-
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-        });
-    }, {
-        threshold: 0.18,
-        rootMargin: '0px 0px -40px 0px'
-    });
-
-    revealElements.forEach((element) => {
-        revealObserver.observe(element);
-    });
-}
-
-roomCarousels.forEach((carousel) => {
-    const track = carousel.querySelector('[data-room-track]');
-    const slides = [...carousel.querySelectorAll('[data-room-slide]')];
-    const dotsContainer = carousel.querySelector('.rooms-carousel__dots');
-    const prevButton = carousel.querySelector('[data-room-prev]');
-    const nextButton = carousel.querySelector('[data-room-next]');
-
-    if (!track || slides.length === 0) {
-        return;
-    }
-
-    let dots = [];
-
-    if (dotsContainer) {
-        const dotsLabel = dotsContainer.getAttribute('aria-label') ?? 'este carrusel';
-        const carouselLabel = dotsLabel.replace(/^Selector de imágenes de /, '');
-
-        dotsContainer.replaceChildren();
-
-        slides.forEach((_, index) => {
-            const dot = document.createElement('button');
-            dot.type = 'button';
-            dot.className = 'rooms-carousel__dot';
-            dot.dataset.roomDot = String(index);
-            dot.setAttribute('aria-label', `Mostrar imagen ${index + 1} de ${carouselLabel}`);
-            dot.setAttribute('aria-pressed', String(index === 0));
-
-            if (index === 0) {
-                dot.classList.add('is-active');
-            }
-
-            dotsContainer.append(dot);
-        });
-
-        dots = [...dotsContainer.querySelectorAll('[data-room-dot]')];
-    }
-
-    let activeIndex = 0;
-    let scrollTimer;
-
-    function updateCarousel(index) {
-        activeIndex = index;
-
-        slides.forEach((slide, slideIndex) => {
-            slide.setAttribute('aria-hidden', String(slideIndex !== activeIndex));
-        });
-
-        dots.forEach((dot, dotIndex) => {
-            const isActive = dotIndex === activeIndex;
-            dot.classList.toggle('is-active', isActive);
-            dot.setAttribute('aria-pressed', String(isActive));
-        });
-    }
-
-    function goToSlide(index) {
-        const safeIndex = (index + slides.length) % slides.length;
-        slides[safeIndex].scrollIntoView({
-            behavior: 'smooth',
-            block: 'nearest',
-            inline: 'start'
-        });
-        updateCarousel(safeIndex);
-    }
-
-    prevButton?.addEventListener('click', () => {
-        goToSlide(activeIndex - 1);
-    });
-
-    nextButton?.addEventListener('click', () => {
-        goToSlide(activeIndex + 1);
-    });
-
-    dots.forEach((dot, index) => {
-        dot.addEventListener('click', () => {
-            goToSlide(index);
-        });
-    });
-
-    track.addEventListener('scroll', () => {
-        window.clearTimeout(scrollTimer);
-        scrollTimer = window.setTimeout(() => {
-            const nextIndex = Math.round(track.scrollLeft / track.clientWidth);
-            updateCarousel(Math.max(0, Math.min(slides.length - 1, nextIndex)));
-        }, 60);
-    });
-
-    updateCarousel(0);
-});
+const bookingBarLlegada = document.querySelector('#bb-llegada');
+const bookingBarSalida = document.querySelector('#bb-salida');
+const bookingBarPersonas = document.querySelector('#bb-huespedes');
 
 function isoDateFromOffset(offsetDays = 0) {
     const date = new Date();
@@ -648,8 +497,13 @@ document.addEventListener('click', (evento) => {
         return;
     }
 
-    const href = enlace.getAttribute('href') || '';
+    const original = enlace.getAttribute('href') || '';
+    const href = enPlataformaActual(enlaceTipoConFechas(original));
     const sinRef = enlace.getAttribute('data-sin-referencia') === '1';
+
+    if (href !== original && typeof enlace.setAttribute === 'function') {
+        enlace.setAttribute('href', href);
+    }
 
     if (sinRef) {
         olvidarReferencia();
@@ -671,8 +525,59 @@ document.addEventListener('click', (evento) => {
     }
 });
 
+const PLATAFORMA_PRODUCCION = 'https://plataforma.hotelherencia.cl';
+// Al abrir la landing en este computador (127.0.0.1 / localhost) la reserva va a la plataforma local.
+const PLATAFORMA_LOCAL = 'http://127.0.0.1:3002';
+
 function urlPlataforma() {
-    return String(window.LANDING_PLATAFORMA_URL || 'https://plataforma.hotelherencia.cl').replace(/\/+$/, '');
+    const host = window.location?.hostname;
+    const porDefecto = host === '127.0.0.1' || host === 'localhost' ? PLATAFORMA_LOCAL : PLATAFORMA_PRODUCCION;
+    return String(window.LANDING_PLATAFORMA_URL || porDefecto).replace(/\/+$/, '');
+}
+
+/** Los enlaces del HTML apuntan a producción; si la plataforma configurada es otra, se cambia solo el origen. */
+function enPlataformaActual(href) {
+    const actual = urlPlataforma();
+
+    if (typeof href !== 'string' || actual === PLATAFORMA_PRODUCCION || !href.startsWith(`${PLATAFORMA_PRODUCCION}/`)) {
+        return href;
+    }
+
+    return actual + href.slice(PLATAFORMA_PRODUCCION.length);
+}
+
+/**
+ * «Reservar este tipo»: si la barra ya tiene fechas válidas, el enlace las lleva junto al tipo
+ * (llegada, salida, personas, tipo). Sin fechas, va solo con el tipo y la plataforma las pide.
+ */
+function enlaceTipoConFechas(href) {
+    let url;
+
+    try {
+        url = new URL(href);
+    } catch {
+        return href;
+    }
+
+    const tipo = url.searchParams.get('tipo');
+
+    if (!tipo || url.pathname !== '/reservar') {
+        return href;
+    }
+
+    const { url: conFechas } = enlaceBarraReserva({
+        llegada: bookingBarLlegada?.value,
+        salida: bookingBarSalida?.value,
+        personas: bookingBarPersonas?.value || '2'
+    });
+
+    if (!conFechas) {
+        return href;
+    }
+
+    const destino = new URL(conFechas);
+    destino.searchParams.set('tipo', tipo);
+    return destino.toString();
 }
 
 function urlApi() {
@@ -1381,42 +1286,4 @@ async function cargarTarifasPublicas() {
 
 if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
     document.addEventListener('DOMContentLoaded', cargarTarifasPublicas);
-}
-
-function iniciarBuscadorFaq() {
-    if (typeof document === 'undefined' || typeof document.getElementById !== 'function') return;
-    const input = document.getElementById('faq-buscar');
-    if (!input || typeof document.querySelectorAll !== 'function') return;
-    const items = Array.from(document.querySelectorAll('.faq-item'));
-
-    function filtrar(termino) {
-        const q = String(termino || '').trim().toLowerCase();
-        for (const item of items) {
-            const texto = (item.textContent || '').toLowerCase();
-            const coincide = !q || texto.includes(q);
-            item.hidden = !coincide;
-            if (q && coincide) item.open = true;
-        }
-    }
-
-    input.addEventListener('input', () => filtrar(input.value));
-
-    document.querySelectorAll('[data-faq-chip]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-            const clave = (btn.getAttribute('data-faq-chip') || '').toLowerCase();
-            input.value = '';
-            filtrar('');
-            const objetivo = items.find((item) => (item.textContent || '').toLowerCase().includes(clave));
-            if (objetivo) {
-                objetivo.open = true;
-                if (typeof objetivo.scrollIntoView === 'function') {
-                    objetivo.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-            }
-        });
-    });
-}
-
-if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
-    document.addEventListener('DOMContentLoaded', iniciarBuscadorFaq);
 }
