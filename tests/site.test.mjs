@@ -75,15 +75,9 @@ test('Hotel: NAP coherente con el texto visible, geo numérico y sin datos inven
     }
 });
 
-test('el FAQ en JSON-LD coincide palabra por palabra con el FAQ visible', () => {
-    const faq = jsonLd(html['index.html']).find((b) => b['@type'] === 'FAQPage');
-    const seccion = html['index.html'].split('id="preguntas-frecuentes"')[1].split('</section>')[0];
-    const visibles = [...seccion.matchAll(/<h3>([\s\S]*?)<\/h3>\s*(?:<\/summary>\s*)?<p>([\s\S]*?)<\/p>/g)].map((m) => [normalizar(m[1]), normalizar(m[2])]);
-    assert.equal(faq.mainEntity.length, visibles.length);
-    faq.mainEntity.forEach((q, i) => {
-        assert.equal(q.name, visibles[i][0]);
-        assert.equal(q.acceptedAnswer.text, visibles[i][1]);
-    });
+test('sin FAQ visible no se declara FAQPage en el JSON-LD', () => {
+    assert.ok(!jsonLd(html['index.html']).some((b) => b['@type'] === 'FAQPage'));
+    assert.doesNotMatch(html['index.html'], /#faq"/);
 });
 
 test('CSP: el hash autoriza el script inline y la meta coincide con la cabecera de vercel.json', () => {
@@ -131,18 +125,20 @@ test('imágenes: alt, dimensiones, y lazy solo fuera del hero', () => {
     const imgs = [...doc.matchAll(/<img\s[\s\S]*?>/g)].map((m) => m[0]);
     assert.ok(imgs.length > 5);
     imgs.forEach((img, i) => {
-        assert.match(img, /\salt="[^"]{10,}"/, `img ${i} sin alt descriptivo`);
+        // La hoja del logo es decorativa: el enlace que la contiene ya dice «Hotel Herencia».
+        if (/class="logo__leaf"/.test(img)) assert.match(img, /\salt=""/, `img ${i}: la hoja decorativa lleva alt vacío`);
+        else assert.match(img, /\salt="[^"]{10,}"/, `img ${i} sin alt descriptivo`);
         assert.match(img, /\swidth="\d+"/, `img ${i} sin width`);
         assert.match(img, /\sheight="\d+"/, `img ${i} sin height`);
     });
-    const logo = imgs.find((img) => /logo-herencia/.test(img));
-    const fotoHero = imgs.find((img) => /hero__photo|hotel-herencia\.(jpg|webp)/.test(img));
-    assert.ok(logo, 'el hero debe mostrar el logo en PNG');
+    const [logoCabecera, logoPie] = imgs.filter((img) => /logo-herencia-hoja\.svg/.test(img));
+    const fotoHero = imgs.find((img) => /hotel-herencia-950\.webp/.test(img));
+    assert.ok(logoCabecera && logoPie, 'cabecera y pie muestran la hoja del logo');
     assert.ok(fotoHero, 'el hero debe conservar la foto del hotel');
-    assert.doesNotMatch(logo, /loading="lazy"/, 'el logo del hero no debe ser lazy');
+    assert.doesNotMatch(logoCabecera, /loading="lazy"/, 'el logo de la cabecera no debe ser lazy');
     assert.match(fotoHero, /fetchpriority="high"/);
     assert.doesNotMatch(fotoHero, /loading="lazy"/, 'la imagen del hero no debe ser lazy');
-    imgs.filter((img) => img !== logo && img !== fotoHero).forEach((img) => assert.match(img, /loading="lazy"/));
+    imgs.filter((img) => img !== logoCabecera && img !== fotoHero).forEach((img) => assert.match(img, /loading="lazy"/));
 });
 
 test('sitemap: solo URLs canónicas de páginas existentes, y robots.txt lo declara sin bloquear buscadores', () => {
@@ -314,7 +310,7 @@ test('el texto público no afirma servicios contradichos ni pone valoraciones en
         }
     }
     // Texto al huésped: Llegada/Salida, nunca «check-in»/«check-out» (los horarios del schema siguen en checkinTime/checkoutTime).
-    assert.match(visible, /Llegada es a partir de las 14:00/);
+    assert.match(visible, /Llegada desde las 14:00/);
     assert.match(visible, /Salida hasta las 12:00/);
     assert.doesNotMatch(visible, /check-?in|check-?out/i);
     assert.match(leer('llms.txt'), /plataforma\.hotelherencia\.cl\/reservar/);
@@ -328,7 +324,10 @@ test('el texto público no afirma servicios contradichos ni pone valoraciones en
 test('landinpage#1: cada tarjeta de habitación reserva por tipo y ningún texto promete un número de habitación', () => {
     const portada = html['index.html'];
     const enlaces = [...portada.matchAll(/<a[^>]*data-reservar-tipo="([^"]+)"[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
-    assert.deepEqual(enlaces.map((m) => m[1]).sort(), ['doble', 'matrimonial']);
+    // Los ids son los de la plataforma (tipos_habitacion): single, doble, matrimonial, matrimonial_mas_1 y triple.
+    assert.deepEqual(enlaces.map((m) => m[1]).sort(), ['doble', 'matrimonial', 'matrimonial_mas_1', 'single', 'triple']);
+    const precios = [...portada.matchAll(/data-precio-tipo="([^"]+)"/g)].map((m) => m[1]).sort();
+    assert.deepEqual(precios, enlaces.map((m) => m[1]).sort(), 'cada tarjeta muestra la tarifa de su tipo');
     for (const [, tipo, href, texto] of enlaces) {
         const url = new URL(href);
         assert.equal(url.origin + url.pathname, 'https://plataforma.hotelherencia.cl/reservar');
