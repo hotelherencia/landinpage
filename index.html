@@ -226,31 +226,53 @@
           "containsPlace": [
             {
               "@type": "HotelRoom",
-              "name": "Habitación Doble Pequeña",
-              "description": "Habitación con dos camas individuales.",
+              "name": "Habitación Single",
+              "description": "Habitación con una cama y baño privado.",
+              "bed": {
+                "@type": "BedDetails",
+                "numberOfBeds": 1,
+                "typeOfBed": "Cama individual"
+              }
+            },
+            {
+              "@type": "HotelRoom",
+              "name": "Habitación Doble",
+              "description": "Habitación con dos camas individuales y baño privado.",
               "bed": {
                 "@type": "BedDetails",
                 "numberOfBeds": 2,
                 "typeOfBed": "Cama individual"
               },
               "image": [
+                "https://www.hotelherencia.cl/assets/img/hab-doble.webp",
                 "https://www.hotelherencia.cl/assets/img/124823346.jpg",
                 "https://www.hotelherencia.cl/assets/img/124823348.jpg"
               ]
             },
             {
               "@type": "HotelRoom",
-              "name": "Habitación con Cama Grande",
-              "description": "Habitación con cama grande, veladores laterales, clóset y baño.",
+              "name": "Habitación Matrimonial",
+              "description": "Habitación con cama matrimonial, veladores y baño privado.",
               "bed": {
                 "@type": "BedDetails",
                 "numberOfBeds": 1,
-                "typeOfBed": "Cama grande"
+                "typeOfBed": "Cama matrimonial"
               },
               "image": [
+                "https://www.hotelherencia.cl/assets/img/hab-matrimonial.webp",
                 "https://www.hotelherencia.cl/assets/img/124822057.jpg",
                 "https://www.hotelherencia.cl/assets/img/124822020.jpg"
               ]
+            },
+            {
+              "@type": "HotelRoom",
+              "name": "Habitación Matrimonial + 1 cama",
+              "description": "Habitación con una cama matrimonial y una cama individual, y baño privado."
+            },
+            {
+              "@type": "HotelRoom",
+              "name": "Habitación Triple",
+              "description": "Habitación con camas para tres personas y baño privado."
             }
           ],
           "logo": {
@@ -312,978 +334,585 @@
       ]
     }
     </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": "https://www.hotelherencia.cl/#faq",
-      "isPartOf": {
-        "@id": "https://www.hotelherencia.cl/#webpage"
-      },
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Dónde se ubica Hotel Herencia en Chillán?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Estamos en Calle Diego de Almagro 751, Chillán, a aproximadamente 1,5 a 1,7 km de la Plaza de Armas y a 2,8 km de la estación de trenes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El hotel cuenta con estacionamiento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Hotel Herencia dispone de estacionamiento para facilitar la llegada y salida de huéspedes que viajan en auto."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿La estadía incluye desayuno?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El hotel ofrece desayuno buffet incluido, junto con WiFi y aire acondicionado, para una experiencia de estadía cómoda en Chillán."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué tipos de habitaciones ofrece Hotel Herencia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El hotel tiene 17 habitaciones. En esta página se muestran la Habitación Doble Pequeña, con dos camas individuales, y la Habitación con Cama Grande, pensadas para descanso o viajes de trabajo. Cada habitación tiene baño privado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo consultar disponibilidad o reservar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Puedes enviar tus fechas, cantidad de huéspedes y requerimientos desde el formulario de contacto. También puedes llamar o escribir por WhatsApp al +56 9 5649 1501, o consultar en https://plataforma.hotelherencia.cl/reservar. Respondemos a la brevedad."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué hay cerca de Hotel Herencia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El hotel está a pasos de Avenida Argentina, punto neurálgico de la cultura gastronómica y recreativa de Chillán, a aproximadamente 1,5 a 1,7 km de la Plaza de Armas y a 2,8 km de la estación de trenes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué servicios incluye Hotel Herencia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La estadía incluye desayuno buffet, WiFi, TV cable, aire acondicionado, baño privado y estacionamiento. La recepción atiende las 24 horas. El hotel también tiene salas interiores y comedor."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo alojar con niños o en grupo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cada habitación recibe hasta 3 personas. Si viajan 4 o más, recepción arma la estadía con varias habitaciones. Indica el número de huéspedes en el formulario o por WhatsApp y te confirmaremos la opción disponible para tus fechas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Es un hotel adecuado para viajes de trabajo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Las habitaciones están pensadas para estadías laborales o de descanso, con WiFi, aire acondicionado, desayuno y estacionamiento, y la ubicación permite llegar con facilidad al centro de Chillán y a la estación de trenes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Enviar el formulario confirma la reserva?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El formulario envía tu consulta o solicitud a recepción, que la revisa y te contacta por el medio que indicaste. La estadía queda confirmada solo cuando recepción la confirma."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo contacto a recepción de Hotel Herencia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Por teléfono o WhatsApp al +56 9 5649 1501, por Instagram (@hotelherencia) o con el formulario de contacto de esta página."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿A qué hora es la Llegada y la Salida?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La Llegada es a partir de las 14:00 y la Salida hasta las 12:00. Llegar antes o salir más tarde tiene un cobro de $10.000 por hora, sujeto a disponibilidad."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué medios de pago aceptan?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Efectivo, tarjeta y transferencia."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Hay que pagar un abono para reservar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No se pide abono previo, salvo en reservas de delegaciones, que pagan el 50 % de la estadía. El saldo se paga a la Llegada; los clientes frecuentes pueden pagar a la Salida y las empresas facturan a fin de mes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuáles son las reglas de la estadía?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Se aceptan mascotas pequeñas sin costo (los daños quedan a cargo del huésped). Está prohibido fumar en las habitaciones (multa de 2 UTM); se puede fumar en las terrazas. Los menores de edad se alojan solo bajo supervisión de un adulto. Se permiten visitas con aviso previo en recepción. El guardaequipaje es gratuito antes de la Llegada y después de la Salida."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuál es el horario del desayuno?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Buffet de lunes a sábado de 07:00 a 10:00 y domingo de 08:00 a 11:00. Si necesitas opción vegetariana o sin gluten, avisa con anticipación a recepción."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Se puede solicitar cena?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, previa coordinación con recepción. Incluye plato de fondo, ensalada, postre, jugo o café y pan, y se sirve entre las 19:00 y las 00:00."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Hay descuento por reservar más de una noche?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hay valores especiales según la cantidad de personas y de noches. Consúltalo con recepción al reservar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El hotel tiene accesibilidad para personas con movilidad reducida?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hay 8 habitaciones en el primer piso y una de ellas tiene baño adaptado para personas con discapacidad. El hotel no cuenta con rampa."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuál es la política de cancelación?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Puedes cancelar sin costo hasta 24 horas antes de la Llegada. Fuera de ese plazo se cobra el total de la reserva (control no-show). Las reservas hechas por Booking se rigen por las condiciones de esa plataforma."
-          }
-        }
-      ]
-    }
-    </script>
 </head>
-
 <body>
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-        <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></symbol>
-        <symbol id="i-parking" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
-        <symbol id="i-cafe" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
-        <symbol id="i-frio" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 3.5 3 2 3-2M9 20.5l3-2 3 2M3.6 10.6l3.2-1.6-.2-3.6M20.4 13.4l-3.2 1.6.2 3.6M3.6 13.4l3.2 1.6-.2 3.6M20.4 10.6l-3.2-1.6.2-3.6"/></symbol>
-        <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="m17 2-5 5-5-5"/></symbol>
-        <symbol id="i-bano" viewBox="0 0 24 24"><path d="M4 12h16a1 1 0 0 1 1 1v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2a1 1 0 0 1 1-1Z"/><path d="M6 12V5a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2"/></symbol>
-        <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-        <symbol id="i-estrella" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></symbol>
-        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-        <symbol id="i-telefono" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
-        <symbol id="i-whatsapp" viewBox="0 0 24 24"><path class="relleno" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41Z"/></symbol>
-        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 20.5l1.6-5.3A8.4 8.4 0 1 1 21 11.5Z"/></symbol>
-        <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
-        <symbol id="i-cama" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></symbol>
-        <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></symbol>
-        <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-        <symbol id="i-izq" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
-        <symbol id="i-der" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
-        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-        <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-        <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6Z"/><path d="m9 12 2 2 4-4"/></symbol>
-    </svg>
+<!-- ============ Sprite de íconos ============ -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.86a10 10 0 0 1 14 0"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M12 2v20"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="m17 2-5 5-5-5"/></symbol>
+  <symbol id="i-bath" viewBox="0 0 24 24"><path d="M10 4 8 6"/><path d="M17 19v2"/><path d="M2 12h20"/><path d="M7 19v2"/><path d="M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.5 20.5 4.8 16.6A8.6 8.6 0 1 1 7.6 19.3Z"/><path d="M9 8.2c.3-.4.8-.4 1 0l.7 1.5c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.5.7c.4.2.4.7 0 1-.6.6-1.3 1-2.2.8-2.4-.5-4.4-2.5-4.9-4.9-.2-.9.2-1.6.8-2.2Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
 
-    <header class="site-header" data-nav-open="false">
-        <div class="container site-header__inner">
-            <a class="site-header__brand" href="#inicio" aria-label="Hotel Herencia, ir al inicio">
-                <img class="site-header__logo" src="assets/img/logo-herencia-hoja.svg"
-                    width="51" height="45" alt="Logo de Hotel Herencia">
-                <span class="site-header__name">Hotel Herencia</span>
-            </a>
-            <button class="site-header__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-sitio">
-                <svg class="icono icono--abrir" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
-                <svg class="icono icono--cerrar" aria-hidden="true" focusable="false"><use href="#i-cerrar"/></svg>
-                <span>Menú</span>
-            </button>
-            <nav class="site-nav" id="menu-sitio" aria-label="Secciones del sitio">
-                <a href="#habitaciones">Habitaciones</a>
-                <a href="#servicios">Servicios</a>
-                <a href="#ubicacion">Ubicación</a>
-                <a href="#preguntas-frecuentes">Preguntas</a>
-                <a href="#contacto">Contacto</a>
-                <a class="site-nav__tel" href="tel:+56956491501">
-                    <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-telefono"/></svg>+56 9 5649 1501
-                </a>
-                <a class="button button--primary button--sm site-nav__cta" href="https://plataforma.hotelherencia.cl/reservar">Reservar</a>
-            </nav>
-        </div>
-    </header>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <main id="contenido" tabindex="-1">
-        <section class="hero" id="inicio" aria-labelledby="hero-titulo">
-            <div class="container hero__grid">
-                <div class="hero__copy">
-                    <p class="eyebrow">Hotel en Chillán · Región de Ñuble</p>
-                    <h1 id="hero-titulo">Hotel en Chillán para descansar cerca del centro.</h1>
-                    <p class="hero__lede">
-                        Hotel Herencia es un <strong>hotel en Chillán con desayuno, estacionamiento y WiFi</strong>,
-                        ubicado <strong>a pasos de Avenida Argentina</strong>, punto neurálgico de la cultura gastronómica y recreativa de Chillán.
-                    </p>
+<!-- ============ Header ============ -->
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a class="logo" href="#top" aria-label="Hotel Herencia, ir al inicio">
+      <img class="logo__leaf" src="assets/img/logo-herencia-hoja.svg" alt="" width="46" height="41">
+      <span class="logo__text">Hotel Herencia</span>
+    </a>
 
-                    <form class="booking-bar" id="reservar-rapido" data-barra-reserva action="/reservar" method="get" novalidate aria-label="Búsqueda rápida de disponibilidad">
-                        <div class="booking-bar__fields">
-                            <label class="booking-bar__field">
-                                <span>Llegada</span>
-                                <input type="date" id="rapido-llegada" name="llegada" required>
-                            </label>
-                            <label class="booking-bar__field">
-                                <span>Salida</span>
-                                <input type="date" id="rapido-salida" name="salida" required>
-                            </label>
-                            <label class="booking-bar__field booking-bar__field--personas">
-                                <span>Huéspedes</span>
-                                <input type="number" id="rapido-personas" name="personas" min="1" max="30" value="2" inputmode="numeric" required>
-                            </label>
-                            <button class="button button--primary booking-bar__submit" type="submit">
-                                Ver disponibilidad
-                                <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-flecha"/></svg>
-                            </button>
-                        </div>
-                        <p class="form-status booking-bar__status" role="alert" data-barra-estado hidden></p>
-                    </form>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <ul class="site-nav__list">
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
 
-                    <div class="hero__actions">
-                        <a class="button button--primary button--lg" href="https://plataforma.hotelherencia.cl/reservar">
-                            Ver disponibilidad y reservar
-                            <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-flecha"/></svg>
-                        </a>
-                        <a class="button button--secondary button--lg button--whatsapp" href="https://wa.me/56956491501?text=Hola%2C%20quiero%20consultar%20disponibilidad%20en%20Hotel%20Herencia." target="_blank" rel="noopener noreferrer">
-                            <svg class="icono icono--whatsapp" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
-                            Escribir por WhatsApp
-                        </a>
-                    </div>
-                    <p class="hero__alt">
-                        ¿Viajas en grupo o tienes una consulta general? <a href="#contacto">Escríbenos aquí</a> · <a href="#ubicacion">Ver ubicación</a>
-                    </p>
+    <div class="site-header__actions">
+      <a class="header-phone" href="tel:+56956491501">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        <span>+56 9 5649 1501</span>
+      </a>
+      <a class="btn btn--primary btn--sm" href="#booking-bar" data-focus="bb-llegada">Reservar</a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú">
+        <svg class="icon icon--open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-                    <ul class="hero__chips" aria-label="Atributos principales del hotel">
-                        <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-wifi"/></svg>WiFi</li>
-                        <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-parking"/></svg>Estacionamiento</li>
-                        <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-cafe"/></svg>Desayuno buffet</li>
-                        <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-frio"/></svg>Aire acondicionado</li>
-                        <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-reloj"/></svg>Recepción 24 horas</li>
-                        <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-tv"/></svg>TV cable</li>
-                    </ul>
-                </div>
+<main id="contenido">
 
-                <figure class="hero__media">
-                    <picture>
-                        <source srcset="assets/img/hotel-herencia.webp 1x, assets/img/hotel-herencia-950.webp 2x" type="image/webp">
-                        <img src="assets/img/hotel-herencia.jpg"
-                            alt="Exterior del Hotel Herencia con jardines y fachada principal" class="hero__photo"
-                            width="475" height="476" fetchpriority="high" decoding="async">
-                    </picture>
-                    <figcaption class="hero__badge">
-                        <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-estrella"/></svg>
-                        <span><strong>Excelentes valoraciones</strong> 8,2 puntos en Booking</span>
-                    </figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <section class="trust" aria-label="Por qué elegir Hotel Herencia">
-            <div class="container">
-                <ul class="trust__list">
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-estrella"/></svg><span><strong>8,2 en Booking</strong>Valoración de huéspedes</span></li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><span><strong>Cerca del centro</strong>A pasos de Avenida Argentina</span></li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-cafe"/></svg><span><strong>Desayuno incluido</strong>Buffet cada mañana</span></li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-escudo"/></svg><span><strong>Trato directo</strong>Recepción atiende las 24 horas</span></li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="section section--rooms" id="habitaciones" aria-labelledby="habitaciones-titulo">
-            <div class="container">
-                <div class="section-heading" data-reveal>
-                    <p class="eyebrow">Habitaciones</p>
-                    <h2 id="habitaciones-titulo">¿Qué habitaciones ofrece Hotel Herencia?</h2>
-                    <p>
-                        Conoce opciones de habitación para quienes buscan un hotel en Chillán con buena ubicación,
-                        ambiente cálido y una experiencia de descanso simple.
-                    </p>
-                </div>
-
-                <div class="room-grid">
-                    <article class="room-card" data-reveal>
-                        <div class="rooms-carousel" data-carousel>
-                            <div class="rooms-carousel__viewport">
-                                <div class="rooms-carousel__track" data-room-track tabindex="0" role="group" aria-label="Fotos de Habitación Doble Pequeña">
-                                    <article class="room-slide" data-room-slide>
-                                        <figure class="room-slide__media">
-                                            <picture>
-                                                <source type="image/webp" srcset="assets/img/124823346-640.webp 640w, assets/img/124823346.webp 1024w" sizes="(max-width: 860px) 100vw, 560px">
-                                                <img src="assets/img/124823346.jpg"
-                                                    alt="Habitación doble pequeña con dos camas individuales, velador central y lámpara"
-                                                    width="1024" height="685" loading="lazy" decoding="async">
-                                            </picture>
-                                            <figcaption class="room-slide__caption">Vista general</figcaption>
-                                        </figure>
-                                    </article>
-                                    <article class="room-slide" data-room-slide>
-                                        <figure class="room-slide__media">
-                                            <picture>
-                                                <source type="image/webp" srcset="assets/img/124823348-640.webp 640w, assets/img/124823348.webp 1024w" sizes="(max-width: 860px) 100vw, 560px">
-                                                <img src="assets/img/124823348.jpg"
-                                                    alt="Vista frontal de la habitación doble pequeña con dos camas individuales"
-                                                    width="1024" height="685" loading="lazy" decoding="async">
-                                            </picture>
-                                            <figcaption class="room-slide__caption">Vista frontal</figcaption>
-                                        </figure>
-                                    </article>
-                                </div>
-                            </div>
-                            <div class="rooms-carousel__footer">
-                                <div class="rooms-carousel__controls">
-                                    <button class="rooms-carousel__button" type="button" data-room-prev
-                                        aria-label="Ver imagen anterior de Habitación Doble Pequeña"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-izq"/></svg></button>
-                                    <button class="rooms-carousel__button" type="button" data-room-next
-                                        aria-label="Ver siguiente imagen de Habitación Doble Pequeña"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-der"/></svg></button>
-                                </div>
-                                <div class="rooms-carousel__dots" aria-label="Selector de imágenes de Habitación Doble Pequeña"></div>
-                            </div>
-                        </div>
-                        <div class="room-card__body">
-                            <p class="kicker">2 camas individuales</p>
-                            <h3>Habitación Doble Pequeña</h3>
-                            <ul class="room-card__features">
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-cama"/></svg>Dos camas individuales</li>
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-bano"/></svg>Baño privado</li>
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-cafe"/></svg>Desayuno buffet</li>
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-wifi"/></svg>WiFi y TV cable</li>
-                            </ul>
-                            <p class="room-card__precio" data-precio-tipo="doble">Tarifa según fechas al reservar</p>
-                            <a class="button button--primary room-card__cta" data-reservar-tipo="doble"
-                                href="https://plataforma.hotelherencia.cl/reservar?tipo=doble">Reservar este tipo</a>
-                        </div>
-                    </article>
-
-                    <article class="room-card" data-reveal>
-                        <div class="rooms-carousel" data-carousel>
-                            <div class="rooms-carousel__viewport">
-                                <div class="rooms-carousel__track" data-room-track tabindex="0" role="group" aria-label="Fotos de Habitación con Cama Grande">
-                                    <article class="room-slide" data-room-slide>
-                                        <figure class="room-slide__media">
-                                            <picture>
-                                                <source type="image/webp" srcset="assets/img/124822057-640.webp 640w, assets/img/124822057.webp 1024w" sizes="(max-width: 860px) 100vw, 560px">
-                                                <img src="assets/img/124822057.jpg"
-                                                    alt="Habitación con cama grande, veladores laterales y lámparas encendidas"
-                                                    width="1024" height="685" loading="lazy" decoding="async">
-                                            </picture>
-                                            <figcaption class="room-slide__caption">Cama principal</figcaption>
-                                        </figure>
-                                    </article>
-                                    <article class="room-slide" data-room-slide>
-                                        <figure class="room-slide__media">
-                                            <picture>
-                                                <source type="image/webp" srcset="assets/img/124822020-640.webp 640w, assets/img/124822020.webp 1024w" sizes="(max-width: 860px) 100vw, 560px">
-                                                <img src="assets/img/124822020.jpg"
-                                                    alt="Vista interior de la habitación con cama grande, clóset y acceso al baño"
-                                                    width="1024" height="685" loading="lazy" decoding="async">
-                                            </picture>
-                                            <figcaption class="room-slide__caption">Interior y baño</figcaption>
-                                        </figure>
-                                    </article>
-                                </div>
-                            </div>
-                            <div class="rooms-carousel__footer">
-                                <div class="rooms-carousel__controls">
-                                    <button class="rooms-carousel__button" type="button" data-room-prev
-                                        aria-label="Ver imagen anterior de Habitación con Cama Grande"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-izq"/></svg></button>
-                                    <button class="rooms-carousel__button" type="button" data-room-next
-                                        aria-label="Ver siguiente imagen de Habitación con Cama Grande"><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-der"/></svg></button>
-                                </div>
-                                <div class="rooms-carousel__dots" aria-label="Selector de imágenes de Habitación con Cama Grande"></div>
-                            </div>
-                        </div>
-                        <div class="room-card__body">
-                            <p class="kicker">Cama grande</p>
-                            <h3>Habitación con Cama Grande</h3>
-                            <ul class="room-card__features">
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-cama"/></svg>Una cama grande</li>
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-bano"/></svg>Baño privado</li>
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-cafe"/></svg>Desayuno buffet</li>
-                                <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-frio"/></svg>Aire acondicionado</li>
-                            </ul>
-                            <p class="room-card__precio" data-precio-tipo="matrimonial">Tarifa según fechas al reservar</p>
-                            <a class="button button--primary room-card__cta" data-reservar-tipo="matrimonial"
-                                href="https://plataforma.hotelherencia.cl/reservar?tipo=matrimonial">Reservar este tipo</a>
-                        </div>
-                    </article>
-                </div>
-                <p class="room-grid__nota">El hotel tiene 17 habitaciones con baño privado; cada una recibe hasta 3 personas. El precio de tus fechas se muestra al reservar.</p>
-
-                <div class="hotel-gallery" data-reveal>
-                    <div class="hotel-gallery__copy">
-                        <p class="eyebrow">Galería del hotel</p>
-                        <h3>Espacios comunes de Hotel Herencia</h3>
-                        <p>
-                            Recorre recepción, salas interiores y comedor para conocer mejor el ambiente del
-                            hotel antes de consultar tu estadía en Chillán.
-                        </p>
-                    </div>
-                    <ul class="hotel-gallery__grid" tabindex="0" aria-label="Fotos de los espacios comunes">
-                        <li class="hotel-gallery__item hotel-gallery__item--destacada">
-                            <figure>
-                                <picture>
-                                    <source type="image/webp" srcset="assets/img/124825882-640.webp 640w, assets/img/124825882.webp 1024w" sizes="(max-width: 860px) 85vw, 600px">
-                                    <img src="assets/img/124825882.jpg" alt="Recepción interior del hotel con sofá y mostrador" width="1024" height="685" loading="lazy" decoding="async">
-                                </picture>
-                                <figcaption>Recepción</figcaption>
-                            </figure>
-                        </li>
-                        <li class="hotel-gallery__item">
-                            <figure>
-                                <picture>
-                                    <source type="image/webp" srcset="assets/img/124824164-640.webp 640w, assets/img/124824164.webp 1024w" sizes="(max-width: 860px) 85vw, 300px">
-                                    <img src="assets/img/124824164.jpg" alt="Sala interior del hotel con sofá, sillón y decoración" width="1024" height="685" loading="lazy" decoding="async">
-                                </picture>
-                                <figcaption>Espacio interior</figcaption>
-                            </figure>
-                        </li>
-                        <li class="hotel-gallery__item">
-                            <figure>
-                                <picture>
-                                    <source type="image/webp" srcset="assets/img/124825874-640.webp 640w, assets/img/124825874.webp 1024w" sizes="(max-width: 860px) 85vw, 300px">
-                                    <img src="assets/img/124825874.jpg" alt="Sala interior del hotel con sofá turquesa y mesa auxiliar" width="1024" height="685" loading="lazy" decoding="async">
-                                </picture>
-                                <figcaption>Sala interior</figcaption>
-                            </figure>
-                        </li>
-                        <li class="hotel-gallery__item">
-                            <figure>
-                                <picture>
-                                    <source type="image/webp" srcset="assets/img/cocina-640.webp 640w, assets/img/cocina.webp 1024w" sizes="(max-width: 860px) 85vw, 300px">
-                                    <img src="assets/img/cocina.jpg" alt="Comedor común de Hotel Herencia con mesas y sillas" width="1024" height="685" loading="lazy" decoding="async">
-                                </picture>
-                                <figcaption>Comedor</figcaption>
-                            </figure>
-                        </li>
-                        <li class="hotel-gallery__item">
-                            <figure>
-                                <picture>
-                                    <source type="image/webp" srcset="assets/img/124824018-640.webp 640w, assets/img/124824018.webp 1024w" sizes="(max-width: 860px) 85vw, 300px">
-                                    <img src="assets/img/124824018.jpg" alt="Barra y área de servicio de desayuno del hotel" width="1024" height="685" loading="lazy" decoding="async">
-                                </picture>
-                                <figcaption>Área de desayuno</figcaption>
-                            </figure>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section class="section section--alt" id="servicios" aria-labelledby="servicios-titulo">
-            <div class="container">
-                <div class="section-heading" data-reveal>
-                    <p class="eyebrow">Servicios</p>
-                    <h2 id="servicios-titulo">¿Qué servicios tiene Hotel Herencia en Chillán?</h2>
-                    <p>
-                        Hotel Herencia reúne atributos que suelen definir la elección de un hotel en Chillán:
-                        ubicación práctica, desayuno, estacionamiento, WiFi y habitaciones cómodas para descansar o
-                        trabajar.
-                    </p>
-                </div>
-
-                <ul class="amenities" aria-label="Servicios incluidos">
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-cafe"/></svg>Desayuno buffet incluido</li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-wifi"/></svg>WiFi</li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-parking"/></svg>Estacionamiento</li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-frio"/></svg>Aire acondicionado</li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-tv"/></svg>TV cable</li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-bano"/></svg>Baño privado</li>
-                    <li><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-reloj"/></svg>Recepción 24 horas</li>
-                </ul>
-
-                <div class="card-grid card-grid--3">
-                    <article class="card" data-reveal>
-                        <p class="kicker">Desayuno + WiFi</p>
-                        <h3>Comodidad desde la mañana</h3>
-                        <p>
-                            Para quienes priorizan una estadía simple, el hotel ofrece desayuno, WiFi y aire
-                            acondicionado, tres de los servicios más buscados al reservar un hotel en Chillán.
-                        </p>
-                    </article>
-                    <article class="card" data-reveal>
-                        <p class="kicker">Ubicación</p>
-                        <h3>Cerca del centro y con buena conectividad</h3>
-                        <p>
-                            La ubicación en Diego de Almagro 751 permite llegar con facilidad al centro de Chillán, a
-                            la Plaza de Armas y a la estación de trenes, algo especialmente útil para viajes cortos o
-                            de trabajo.
-                        </p>
-                    </article>
-                    <article class="card" data-reveal>
-                        <p class="kicker">Descanso</p>
-                        <h3>Habitaciones para trabajo o pausa</h3>
-                        <p>
-                            Las habitaciones están pensadas para quienes necesitan una base cómoda en la ciudad, ya sea
-                            para una escapada, una visita familiar o una estadía laboral en Chillán.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="ubicacion" aria-labelledby="ubicacion-titulo">
-            <div class="container location">
-                <div class="location__copy" data-reveal>
-                    <p class="eyebrow">Ubicación</p>
-                    <h2 id="ubicacion-titulo">¿Dónde está Hotel Herencia en Chillán?</h2>
-                    <p>
-                        Si buscas un hotel en Chillán cerca del centro, nuestra ubicación combina acceso práctico a la
-                        Plaza de Armas, conectividad con la estación de trenes y cercanía a servicios para moverte con
-                        facilidad por la ciudad.
-                    </p>
-
-                    <dl class="location__details">
-                        <div>
-                            <dt><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Dirección</dt>
-                            <dd>Calle Diego de Almagro 751, Chillán, Región de Ñuble</dd>
-                        </div>
-                        <div>
-                            <dt><svg class="icono" aria-hidden="true" focusable="false"><use href="#i-flecha"/></svg>Centro y estación</dt>
-                            <dd>Nos encontramos a aproximadamente 1,5 a 1,7 kilómetros de la Plaza de Armas y a 2,8
-                                kilómetros de la estación de trenes de Chillán.</dd>
-                        </div>
-                    </dl>
-
-                    <a class="button button--secondary" href="https://maps.app.goo.gl/XYgS4ZHtKSHauBpj8" target="_blank"
-                        rel="noopener noreferrer">
-                        <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
-                        Abrir en Google Maps
-                    </a>
-                </div>
-
-                <figure class="map-card" data-reveal>
-                    <picture>
-                        <source srcset="assets/img/maps.webp" type="image/webp">
-                        <img class="location__image" src="assets/img/maps.png"
-                            alt="Mapa de ubicación de Hotel Herencia en Chillán" width="745" height="475" loading="lazy" decoding="async">
-                    </picture>
-                    <figcaption class="map-card__credito">Mapa: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">colaboradores de OpenStreetMap</a></figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!--
-          Sección "Datos clave": respuestas breves y verificables pensadas para buscadores y funciones de IA
-          (AI Overviews / AI Mode). Solo datos confirmados (paquete del hotel 11-11-2026 / Anexo A).
-          Pendiente, si se quiere mostrar: año de apertura / historia del hotel y quién lo dirige.
-        -->
-        <section class="section section--alt" id="datos-clave" aria-labelledby="datos-clave-titulo">
-            <div class="container">
-                <div class="section-heading" data-reveal>
-                    <p class="eyebrow">Hotel Herencia en breve</p>
-                    <h2 id="datos-clave-titulo">Datos clave de Hotel Herencia en Chillán</h2>
-                    <p>
-                        Hotel Herencia es un hotel boutique en Chillán, Región de Ñuble (Chile), ubicado en Calle Diego
-                        de Almagro 751, a pasos de Avenida Argentina. Ofrece desayuno buffet incluido, estacionamiento,
-                        WiFi, aire acondicionado, TV cable y recepción 24 horas. La Llegada es desde las 14:00 y la
-                        Salida hasta las 12:00. Las consultas de reserva las responde directamente su recepción.
-                    </p>
-                </div>
-
-                <div class="card-grid card-grid--3 card-grid--compacta">
-                    <article class="card" data-reveal>
-                        <p class="kicker">Dirección</p>
-                        <h3>Calle Diego de Almagro 751, Chillán</h3>
-                        <p>
-                            Región de Ñuble, Chile, a pasos de Avenida Argentina, punto neurálgico de la cultura gastronómica y recreativa de Chillán.
-                        </p>
-                    </article>
-                    <article class="card" data-reveal>
-                        <p class="kicker">Distancias</p>
-                        <h3>Cerca del centro y de la estación</h3>
-                        <p>
-                            Aproximadamente 1,5 a 1,7 km de la Plaza de Armas y 2,8 km de la estación de trenes de Chillán.
-                        </p>
-                    </article>
-                    <article class="card" data-reveal>
-                        <p class="kicker">Servicios</p>
-                        <h3>Desayuno buffet, WiFi y estacionamiento</h3>
-                        <p>
-                            También aire acondicionado, TV cable, baño privado y recepción 24 horas.
-                        </p>
-                    </article>
-                    <article class="card" data-reveal>
-                        <p class="kicker">Habitaciones</p>
-                        <h3>17 habitaciones con baño privado</h3>
-                        <p>
-                            En esta página se muestran la Habitación Doble Pequeña, con dos camas individuales, y la Habitación con Cama Grande. Cada habitación recibe hasta 3 personas. Espacios comunes: recepción, salas interiores y comedor.
-                        </p>
-                    </article>
-                    <article class="card" data-reveal>
-                        <p class="kicker">Reservas</p>
-                        <h3>Consulta directa con recepción</h3>
-                        <p>
-                            Envía tus fechas y número de huéspedes por el formulario, por teléfono, por WhatsApp o en la plataforma de reservas. La Llegada es desde las 14:00 y la Salida hasta las 12:00. Recepción revisa cada solicitud: enviar el formulario no confirma la estadía.
-                        </p>
-                    </article>
-                    <article class="card" data-reveal>
-                        <p class="kicker">Quién lo opera</p>
-                        <h3>Herencia SpA, empresa de Chillán</h3>
-                        <p>
-                            Hotel Herencia es operado por Herencia SpA (RUT 76.707.504-9). Recepción atiende en el <a href="tel:+56956491501">+56 9 5649 1501</a> (teléfono y WhatsApp).
-                        </p>
-                    </article>
-                </div>
-
-                <div class="alrededores" id="alrededores" data-reveal>
-                    <h3 class="alrededores__titulo">Alrededores del hotel en Chillán y Región de Ñuble</h3>
-                    <p class="alrededores__sub">Distancias aproximadas desde Calle Diego de Almagro 751:</p>
-                    <div class="card-grid card-grid--3 card-grid--compacta">
-                        <article class="card">
-                            <p class="kicker">¿Qué hay cerca?</p>
-                            <h4>Ciudad y cultura</h4>
-                            <ul class="alrededores-lista">
-                                <li><span>Avenida Argentina</span> <span>A pasos</span></li>
-                                <li><span>Plaza de Armas y Catedral</span> <span>~1,4 km</span></li>
-                                <li><span>Mercado y Feria Artesanal</span> <span>~1,9 km</span></li>
-                                <li><span>Museo Claudio Arrau</span> <span>~1,5 km</span></li>
-                            </ul>
-                        </article>
-                        <article class="card">
-                            <p class="kicker">Transporte y accesos</p>
-                            <h4>Conectividad</h4>
-                            <ul class="alrededores-lista">
-                                <li><span>Terminal María Teresa</span> <span>~2,0 km</span></li>
-                                <li><span>Estación de Trenes Chillán</span> <span>~2,8 km</span></li>
-                                <li><span>Aeródromo B. O'Higgins</span> <span>~7 km</span></li>
-                                <li><span>Aeropuerto Carriel Sur (CCP)</span> <span>~105 km</span></li>
-                            </ul>
-                        </article>
-                        <article class="card">
-                            <p class="kicker">Entorno natural</p>
-                            <h4>Región de Ñuble</h4>
-                            <ul class="alrededores-lista">
-                                <li><span>Termas y Nevados de Chillán</span> <span>~82 km</span></li>
-                                <li><span>Valle Las Trancas (Ruta N-55)</span> <span>~75 km</span></li>
-                                <li><span>Quinchamalí (alfarería)</span> <span>~30 km</span></li>
-                                <li><span>Cobquecura / Costa de Ñuble</span> <span>~105 km</span></li>
-                            </ul>
-                        </article>
-                    </div>
-                </div>
-
-                <p class="section-updated">Información revisada el <time datetime="2026-11-16">16 de noviembre de 2026</time>.</p>
-            </div>
-        </section>
-
-        <section class="section" id="preguntas-frecuentes" aria-labelledby="faq-titulo">
-            <div class="container faq">
-                <div class="section-heading faq__heading" data-reveal>
-                    <p class="eyebrow">Preguntas frecuentes</p>
-                    <h2 id="faq-titulo">Información útil antes de reservar</h2>
-                    <p>
-                        Estas respuestas resumen dudas comunes de quienes buscan un hotel en Chillán con desayuno,
-                        estacionamiento y ubicación cercana al centro.
-                    </p>
-                    <p class="faq__ayuda">¿No encuentras tu respuesta? <a href="https://wa.me/56956491501?text=Hola%2C%20tengo%20una%20consulta%20sobre%20Hotel%20Herencia." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>.</p>
-                </div>
-
-                <div class="faq__asistente" data-reveal>
-                    <label class="faq__buscar-label" for="faq-buscar">¿Tienes alguna pregunta sobre el alojamiento?</label>
-                    <input
-                        id="faq-buscar"
-                        class="faq__buscar-input"
-                        type="search"
-                        placeholder="Escribe una palabra (ej. llegada, desayuno, estacionamiento, mascotas)…"
-                        autocomplete="off"
-                    >
-                    <div class="faq__chips" role="group" aria-label="Preguntas recomendadas">
-                        <button type="button" class="faq__chip" data-faq-chip="llegada">¿A qué hora es la llegada y salida?</button>
-                        <button type="button" class="faq__chip" data-faq-chip="desayuno">¿Cómo es el desayuno?</button>
-                        <button type="button" class="faq__chip" data-faq-chip="estacionamiento">¿Tienen estacionamiento?</button>
-                        <button type="button" class="faq__chip" data-faq-chip="reservar">¿Cómo consultar disponibilidad?</button>
-                    </div>
-                </div>
-
-                <div class="faq__lista">
-                    <details class="faq-item">
-                        <summary><h3>¿Dónde se ubica Hotel Herencia en Chillán?</h3></summary>
-                        <p>Estamos en Calle Diego de Almagro 751, Chillán, a aproximadamente 1,5 a 1,7 km de la Plaza de Armas y a 2,8 km de la estación de trenes.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿El hotel cuenta con estacionamiento?</h3></summary>
-                        <p>Sí. Hotel Herencia dispone de estacionamiento para facilitar la llegada y salida de huéspedes que viajan en auto.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿La estadía incluye desayuno?</h3></summary>
-                        <p>Sí. El hotel ofrece desayuno buffet incluido, junto con WiFi y aire acondicionado, para una experiencia de estadía cómoda en Chillán.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Qué tipos de habitaciones ofrece Hotel Herencia?</h3></summary>
-                        <p>El hotel tiene 17 habitaciones. En esta página se muestran la Habitación Doble Pequeña, con dos camas individuales, y la Habitación con Cama Grande, pensadas para descanso o viajes de trabajo. Cada habitación tiene baño privado.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Cómo consultar disponibilidad o reservar?</h3></summary>
-                        <p>Puedes enviar tus fechas, cantidad de huéspedes y requerimientos desde el formulario de contacto. También puedes llamar o escribir por WhatsApp al <a href="tel:+56956491501">+56 9 5649 1501</a>, o consultar en <a href="https://plataforma.hotelherencia.cl/reservar">https://plataforma.hotelherencia.cl/reservar</a>. Respondemos a la brevedad.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Qué hay cerca de Hotel Herencia?</h3></summary>
-                        <p>El hotel está a pasos de Avenida Argentina, punto neurálgico de la cultura gastronómica y recreativa de Chillán, a aproximadamente 1,5 a 1,7 km de la Plaza de Armas y a 2,8 km de la estación de trenes.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Qué servicios incluye Hotel Herencia?</h3></summary>
-                        <p>La estadía incluye desayuno buffet, WiFi, TV cable, aire acondicionado, baño privado y estacionamiento. La recepción atiende las 24 horas. El hotel también tiene salas interiores y comedor.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Puedo alojar con niños o en grupo?</h3></summary>
-                        <p>Cada habitación recibe hasta 3 personas. Si viajan 4 o más, recepción arma la estadía con varias habitaciones. Indica el número de huéspedes en el formulario o por WhatsApp y te confirmaremos la opción disponible para tus fechas.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Es un hotel adecuado para viajes de trabajo?</h3></summary>
-                        <p>Sí. Las habitaciones están pensadas para estadías laborales o de descanso, con WiFi, aire acondicionado, desayuno y estacionamiento, y la ubicación permite llegar con facilidad al centro de Chillán y a la estación de trenes.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Enviar el formulario confirma la reserva?</h3></summary>
-                        <p>No. El formulario envía tu consulta o solicitud a recepción, que la revisa y te contacta por el medio que indicaste. La estadía queda confirmada solo cuando recepción la confirma.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Cómo contacto a recepción de Hotel Herencia?</h3></summary>
-                        <p>Por teléfono o WhatsApp al <a href="tel:+56956491501">+56 9 5649 1501</a>, por Instagram (@hotelherencia) o con el formulario de contacto de esta página.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿A qué hora es la Llegada y la Salida?</h3></summary>
-                        <p>La Llegada es a partir de las 14:00 y la Salida hasta las 12:00. Llegar antes o salir más tarde tiene un cobro de $10.000 por hora, sujeto a disponibilidad.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Qué medios de pago aceptan?</h3></summary>
-                        <p>Efectivo, tarjeta y transferencia.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Hay que pagar un abono para reservar?</h3></summary>
-                        <p>No se pide abono previo, salvo en reservas de delegaciones, que pagan el 50 % de la estadía. El saldo se paga a la Llegada; los clientes frecuentes pueden pagar a la Salida y las empresas facturan a fin de mes.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Cuáles son las reglas de la estadía?</h3></summary>
-                        <p>Se aceptan mascotas pequeñas sin costo (los daños quedan a cargo del huésped). Está prohibido fumar en las habitaciones (multa de 2 UTM); se puede fumar en las terrazas. Los menores de edad se alojan solo bajo supervisión de un adulto. Se permiten visitas con aviso previo en recepción. El guardaequipaje es gratuito antes de la Llegada y después de la Salida.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Cuál es el horario del desayuno?</h3></summary>
-                        <p>Buffet de lunes a sábado de 07:00 a 10:00 y domingo de 08:00 a 11:00. Si necesitas opción vegetariana o sin gluten, avisa con anticipación a recepción.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Se puede solicitar cena?</h3></summary>
-                        <p>Sí, previa coordinación con recepción. Incluye plato de fondo, ensalada, postre, jugo o café y pan, y se sirve entre las 19:00 y las 00:00.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Hay descuento por reservar más de una noche?</h3></summary>
-                        <p>Hay valores especiales según la cantidad de personas y de noches. Consúltalo con recepción al reservar.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿El hotel tiene accesibilidad para personas con movilidad reducida?</h3></summary>
-                        <p>Hay 8 habitaciones en el primer piso y una de ellas tiene baño adaptado para personas con discapacidad. El hotel no cuenta con rampa.</p>
-                    </details>
-                    <details class="faq-item">
-                        <summary><h3>¿Cuál es la política de cancelación?</h3></summary>
-                        <p>Puedes cancelar sin costo hasta 24 horas antes de la Llegada. Fuera de ese plazo se cobra el total de la reserva (control no-show). Las reservas hechas por Booking se rigen por las condiciones de esa plataforma.</p>
-                    </details>
-                </div>
-            </div>
-        </section>
-
-        <section class="section section--contact" id="contacto" aria-labelledby="contacto-titulo">
-            <div class="container contact">
-                <div class="contact__intro" data-reveal>
-                    <p class="eyebrow">Consultas generales y grupos</p>
-                    <h2 id="contacto-titulo">Consultas generales, grupos y convenios</h2>
-                    <p>
-                        Usa este formulario para estadías de grupos (4 o más personas), delegaciones, empresas o
-                        consultas generales. Si solo quieres reservar una habitación, usa la
-                        <a href="#reservar-rapido">barra rápida de fechas</a> arriba para ir directo a la disponibilidad.
-                    </p>
-
-                    <ul class="contact__canales">
-                        <li>
-                            <a class="canal" href="tel:+56956491501">
-                                <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-telefono"/></svg>
-                                <span><strong>Llamar</strong>+56 9 5649 1501</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="canal" href="https://wa.me/56956491501?text=Hola%2C%20quiero%20consultar%20disponibilidad%20en%20Hotel%20Herencia." target="_blank" rel="noopener noreferrer">
-                                <svg class="icono icono--whatsapp" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
-                                <span><strong>Escribir por WhatsApp</strong>Respuesta de recepción</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a class="canal" href="https://www.instagram.com/hotelherencia/" target="_blank" rel="noopener noreferrer">
-                                <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg>
-                                <span><strong>Instagram</strong>@hotelherencia</span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="contact__form-wrap" data-reveal>
-                    <form class="contact-form" data-formulario-contacto method="post" action="#contacto" novalidate>
-                        <fieldset class="contact-form__grupo">
-                            <legend>Tu estadía</legend>
-                            <div class="contact-form__grid contact-form__grid--3">
-                                <label class="field">
-                                    <span>Llegada (opcional)</span>
-                                    <input type="date" id="checkin" name="checkin">
-                                </label>
-                                <label class="field">
-                                    <span>Salida (opcional)</span>
-                                    <input type="date" id="checkout" name="checkout">
-                                </label>
-                                <label class="field">
-                                    <span>Huéspedes <abbr class="req" title="obligatorio">*</abbr></span>
-                                    <input type="number" id="guests" name="guests" min="1" max="30" value="2" inputmode="numeric" required>
-                                </label>
-                            </div>
-                        </fieldset>
-
-                        <fieldset class="contact-form__grupo">
-                            <legend>Tus datos</legend>
-                            <div class="contact-form__grid">
-                                <label class="field field--full">
-                                    <span>Nombre completo <abbr class="req" title="obligatorio">*</abbr></span>
-                                    <input type="text" id="name" name="name" autocomplete="name" maxlength="200" required>
-                                </label>
-                                <label class="field">
-                                    <span>Correo electrónico <abbr class="req" title="obligatorio">*</abbr></span>
-                                    <input type="email" id="email" name="email" autocomplete="email" maxlength="320" inputmode="email" required>
-                                </label>
-                                <label class="field">
-                                    <span>Teléfono <abbr class="req" title="obligatorio">*</abbr></span>
-                                    <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" inputmode="tel" placeholder="+56 9 1234 5678" required>
-                                </label>
-                            </div>
-                        </fieldset>
-
-                        <label class="field field--full">
-                            <span>Mensaje o requerimientos <span class="field__opcional">(opcional)</span></span>
-                            <textarea id="message" name="message" rows="4" maxlength="2000"
-                                placeholder="Cuéntanos si viajas en familia o algún detalle útil para responder. No escribas RUT, datos de salud ni datos de tarjeta."></textarea>
-                        </label>
-
-                        <p class="form-note" data-aviso-grupo hidden>Cada habitación recibe hasta 3 personas. Para 4 o más, recepción arma la reserva con varias habitaciones: envía la consulta o <a data-whatsapp-grupo href="https://wa.me/56956491501?text=Hola%2C%20quiero%20consultar%20disponibilidad%20en%20Hotel%20Herencia." target="_blank" rel="noopener noreferrer">escríbenos por WhatsApp</a>.</p>
-
-                        <div class="contact-form__footer">
-                            <button class="button button--primary button--lg button--submit" type="submit">Enviar consulta</button>
-                            <a class="button button--secondary button--lg" href="https://plataforma.hotelherencia.cl/reservar">Reservar en línea</a>
-                        </div>
-                        <p class="contact-form__note">Responderemos a la brevedad. Enviar no confirma la estadía.</p>
-
-                        <p class="form-status" role="alert" data-disponibilidad-estado hidden></p>
-                        <p class="form-status" role="status" aria-live="polite"></p>
-
-                        <p class="aviso-tratamiento" data-aviso-version="2026-11-10-aviso-02">
-                            Hotel Herencia usará tu nombre, correo, teléfono, fechas y mensaje para responder esta consulta y, si sigues, para dejar la solicitud de alojamiento. Recepción la revisa: enviar no confirma la estadía. No pedimos RUT, datos de salud ni tarjeta; no los escribas en el mensaje. Google reCAPTCHA puntúa el envío. Lee quién trata tus datos, por cuánto tiempo y cómo pedir acceso o supresión en la <a href="privacidad.html">política de tratamiento</a> (versión 2026-11-10-aviso-02).
-                        </p>
-                        <p class="recaptcha-aviso">
-                            Este sitio está protegido por reCAPTCHA y se aplican la
-                            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> y las
-                            <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Condiciones del servicio</a> de Google.
-                        </p>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container site-footer__inner">
-            <div class="site-footer__nap">
-                <p class="site-footer__marca">
-                    <img src="assets/img/logo-herencia-hoja.svg"
-                        width="51" height="45" alt="Logo de Hotel Herencia" loading="lazy" decoding="async">
-                    <span class="site-footer__name">Hotel Herencia</span>
-                </p>
-                <p>Calle Diego de Almagro 751, Chillán, Región de Ñuble, Chile</p>
-                <p><a href="tel:+56956491501">+56 9 5649 1501</a> · <a href="https://wa.me/56956491501?text=Hola%2C%20quiero%20consultar%20disponibilidad%20en%20Hotel%20Herencia." target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
-                <p>Recepción 24 horas</p>
-            </div>
-            <nav class="site-footer__links" aria-label="Enlaces del sitio">
-                <p class="site-footer__titulo">El hotel</p>
-                <a href="#habitaciones">Habitaciones</a>
-                <a href="#servicios">Servicios</a>
-                <a href="#ubicacion">Ubicación</a>
-                <a href="#datos-clave">Datos clave</a>
-                <a href="#preguntas-frecuentes">Preguntas frecuentes</a>
-                <a href="#contacto">Contacto</a>
-            </nav>
-            <div class="site-footer__links">
-                <p class="site-footer__titulo">En la web</p>
-                <a href="https://plataforma.hotelherencia.cl/reservar">Reservar en línea</a>
-                <a href="https://maps.app.goo.gl/XYgS4ZHtKSHauBpj8" target="_blank" rel="noopener noreferrer">Google Maps</a>
-                <a href="https://www.instagram.com/hotelherencia/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                <a href="/privacidad.html">Política de tratamiento de datos</a>
-                <button type="button" class="cookie-link-pie" data-abrir-cookies>Preferencias de cookies</button>
-            </div>
-        </div>
-        <div class="container site-footer__legal">
-            <p>Operado por Herencia SpA · RUT 76.707.504-9</p>
-        </div>
-    </footer>
-
-    <aside class="sticky-cta-wrap" aria-label="Acceso rápido a reservas">
-        <a class="sticky-cta" href="#reservar-rapido">
-            <svg class="icono" aria-hidden="true" focusable="false"><use href="#i-calendario"/></svg>
-            Ver disponibilidad
-        </a>
-    </aside>
-
-    <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Preferencias de cookies" hidden>
-        <p class="cookie-banner__titulo">Preferencias de privacidad y cookies</p>
-        <p class="cookie-banner__texto">
-            Usamos cookies esenciales para la seguridad y envío de solicitudes. La analítica opcional solo se activa si la autorizas.
-            Revisa el detalle en nuestra <a href="/privacidad.html#cookies">política de tratamiento de datos</a>.
+  <!-- ============ Hero ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow">Hotel en Chillán · Región de Ñuble</p>
+        <h1 class="hero__title" id="hero-title">Hotel en Chillán<br> para descansar<br> cerca del centro.</h1>
+        <p class="hero__lead">
+          Hotel Herencia es un <strong>hotel en Chillán con desayuno, estacionamiento y WiFi</strong>, ubicado
+          <strong>a pasos de Avenida Argentina</strong>, punto neurálgico de la cultura gastronómica y recreativa de Chillán.
         </p>
-        <div class="cookie-banner__acciones">
-            <button type="button" class="btn btn--primary" data-cookie-aceptar>Aceptar todas</button>
-            <button type="button" class="btn btn--ghost" data-cookie-rechazar>Solo esenciales</button>
-            <button type="button" class="btn btn--ghost" data-cookie-abrir-config>Configurar</button>
-        </div>
-        <div class="cookie-banner__config" data-cookie-config hidden>
-            <label class="cookie-banner__opcion">
-                <input type="checkbox" checked disabled>
-                <span>Esenciales (seguridad y formulario, siempre activas)</span>
-            </label>
-            <label class="cookie-banner__opcion">
-                <input type="checkbox" data-cookie-analitica>
-                <span>Analítica opcional (medición de navegación sin datos personales)</span>
-            </label>
-            <button type="button" class="btn btn--primary" data-cookie-guardar>Guardar preferencias</button>
-        </div>
-    </aside>
 
-    <script src="assets/js/cookies.js" defer></script>
-    <script src="assets/js/main.js" defer></script>
+        <form class="booking-bar" id="booking-bar" action="/reservar" method="get" aria-label="Reservar habitación" data-barra-reserva novalidate>
+          <div class="booking-bar__field">
+            <label for="bb-llegada">Llegada</label>
+            <input class="input" type="date" id="bb-llegada" name="llegada" required>
+          </div>
+          <div class="booking-bar__field">
+            <label for="bb-salida">Salida</label>
+            <input class="input" type="date" id="bb-salida" name="salida" required>
+          </div>
+          <div class="booking-bar__field booking-bar__field--guests">
+            <label for="bb-huespedes">Huéspedes</label>
+            <input class="input" type="number" id="bb-huespedes" name="personas" value="2" min="1" max="30" inputmode="numeric" required>
+          </div>
+          <button class="btn btn--primary booking-bar__submit" type="submit">
+            Reservar
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+          <p class="booking-bar__status" role="alert" data-barra-estado hidden></p>
+        </form>
+
+        <div class="hero__ctas">
+          <a class="btn btn--outline btn--lg" href="https://wa.me/56956491501" target="_blank" rel="noopener" data-wa="general">
+            <svg class="icon icon--whatsapp" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+
+        <p class="hero__note">
+          ¿Viajas en grupo o tienes una consulta general?
+          <a href="#contacto">Escríbenos aquí</a> · <a href="#ubicacion">Ver ubicación</a>
+        </p>
+
+        <ul class="chips" aria-label="Servicios destacados">
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>WiFi</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg>Estacionamiento</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg>Desayuno buffet</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg>Aire acondicionado</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Recepción 24 horas</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-tv"/></svg>TV cable</li>
+        </ul>
+      </div>
+
+      <figure class="hero__media media" data-name="hotel-herencia-950.webp">
+        <img src="assets/img/hotel-herencia-950.webp" alt="Fachada de Hotel Herencia en Calle Diego de Almagro 751, Chillán" width="950" height="952" fetchpriority="high">
+        <figcaption class="rating-badge">
+          <span class="rating-badge__icon"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"/></svg></span>
+          <span>
+            <strong>Excelentes valoraciones</strong>
+            <span>8,2 puntos en Booking</span>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ Franja de confianza ============ -->
+  <section class="trust" aria-label="Por qué elegirnos">
+    <ul class="container trust__grid">
+      <li class="trust__item">
+        <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></span>
+        <span><strong>8,2 en Booking</strong><span>Valoración de huéspedes</span></span>
+      </li>
+      <li class="trust__item">
+        <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+        <span><strong>Cerca del centro</strong><span>A pasos de Avenida Argentina</span></span>
+      </li>
+      <li class="trust__item">
+        <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg></span>
+        <span><strong>Desayuno incluido</strong><span>Buffet cada mañana</span></span>
+      </li>
+      <li class="trust__item">
+        <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+        <span><strong>Trato directo</strong><span>Recepción atiende las 24 horas</span></span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ Habitaciones ============ -->
+  <section class="section" id="habitaciones" aria-labelledby="habitaciones-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Habitaciones</p>
+        <h2 class="section-title" id="habitaciones-title">¿Qué habitaciones<br> ofrece Hotel Herencia?</h2>
+        <p class="section-lead">Conoce opciones de habitación para quienes buscan un hotel en Chillán con buena ubicación, ambiente cálido y una experiencia de descanso simple.</p>
+      </header>
+
+      <div class="rooms">
+        <article class="room">
+          <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Fotos de la Habitación Single" tabindex="0">
+            <div class="carousel__viewport">
+              <ul class="carousel__track">
+                <li class="carousel__slide media is-missing" data-label="Vista general" data-name="hab single.webp"></li>
+              </ul>
+            </div>
+            <span class="badge carousel__label" aria-live="polite">Vista general</span>
+            <div class="carousel__nav">
+              <button class="carousel__btn" type="button" data-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <button class="carousel__btn" type="button" data-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+            <div class="carousel__dots"></div>
+          </div>
+          <div class="room__body">
+            <p class="kicker">1 cama</p>
+            <h3 class="room__title">Habitación Single</h3>
+            <ul class="room__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>Una sola cama</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>Baño privado</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg>Desayuno buffet</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>WiFi y TV cable</li>
+            </ul>
+            <p class="room__rate" data-precio-tipo="single">Tarifa según fechas al reservar</p>
+            <a class="btn btn--primary" data-reservar-tipo="single" href="https://plataforma.hotelherencia.cl/reservar?tipo=single">Reservar este tipo</a>
+          </div>
+        </article>
+
+        <article class="room">
+          <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Fotos de la Habitación Doble" tabindex="0">
+            <div class="carousel__viewport">
+              <ul class="carousel__track">
+                <li class="carousel__slide media" data-label="Vista general" data-name="hab-doble.webp">
+                  <img src="assets/img/hab-doble.webp" alt="Habitación Doble con dos camas individuales" width="1024" height="685" loading="lazy">
+                </li>
+              </ul>
+            </div>
+            <span class="badge carousel__label" aria-live="polite">Vista general</span>
+            <div class="carousel__nav">
+              <button class="carousel__btn" type="button" data-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <button class="carousel__btn" type="button" data-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+            <div class="carousel__dots"></div>
+          </div>
+          <div class="room__body">
+            <p class="kicker">2 camas individuales</p>
+            <h3 class="room__title">Habitación Doble</h3>
+            <ul class="room__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>Dos camas individuales</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>Baño privado</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg>Desayuno buffet</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>WiFi y TV cable</li>
+            </ul>
+            <p class="room__rate" data-precio-tipo="doble">Tarifa según fechas al reservar</p>
+            <a class="btn btn--primary" data-reservar-tipo="doble" href="https://plataforma.hotelherencia.cl/reservar?tipo=doble">Reservar este tipo</a>
+          </div>
+        </article>
+
+        <article class="room">
+          <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Fotos de la Habitación Matrimonial" tabindex="0">
+            <div class="carousel__viewport">
+              <ul class="carousel__track">
+                <li class="carousel__slide media" data-label="Cama principal" data-name="hab-matrimonial.webp">
+                  <img src="assets/img/hab-matrimonial.webp" alt="Habitación Matrimonial con cama matrimonial y veladores" width="1024" height="685" loading="lazy">
+                </li>
+              </ul>
+            </div>
+            <span class="badge carousel__label" aria-live="polite">Cama principal</span>
+            <div class="carousel__nav">
+              <button class="carousel__btn" type="button" data-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <button class="carousel__btn" type="button" data-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+            <div class="carousel__dots"></div>
+          </div>
+          <div class="room__body">
+            <p class="kicker">Cama matrimonial</p>
+            <h3 class="room__title">Habitación Matrimonial</h3>
+            <ul class="room__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>Una cama matrimonial</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>Baño privado</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg>Desayuno buffet</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg>Aire acondicionado</li>
+            </ul>
+            <p class="room__rate" data-precio-tipo="matrimonial">Tarifa según fechas al reservar</p>
+            <a class="btn btn--primary" data-reservar-tipo="matrimonial" href="https://plataforma.hotelherencia.cl/reservar?tipo=matrimonial">Reservar este tipo</a>
+          </div>
+        </article>
+
+        <article class="room">
+          <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Fotos de la Habitación Matrimonial + 1 cama" tabindex="0">
+            <div class="carousel__viewport">
+              <ul class="carousel__track">
+                <li class="carousel__slide media is-missing" data-label="Vista general" data-name="hab matrimonial plus.webp"></li>
+              </ul>
+            </div>
+            <span class="badge carousel__label" aria-live="polite">Vista general</span>
+            <div class="carousel__nav">
+              <button class="carousel__btn" type="button" data-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <button class="carousel__btn" type="button" data-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+            <div class="carousel__dots"></div>
+          </div>
+          <div class="room__body">
+            <p class="kicker">Cama matrimonial + 1 cama</p>
+            <h3 class="room__title">Habitación Matrimonial + 1 cama</h3>
+            <ul class="room__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>Matrimonial y una individual</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>Baño privado</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg>Desayuno buffet</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>WiFi y TV cable</li>
+            </ul>
+            <p class="room__rate" data-precio-tipo="matrimonial_mas_1">Tarifa según fechas al reservar</p>
+            <a class="btn btn--primary" data-reservar-tipo="matrimonial_mas_1" href="https://plataforma.hotelherencia.cl/reservar?tipo=matrimonial_mas_1">Reservar este tipo</a>
+          </div>
+        </article>
+
+        <article class="room">
+          <div class="carousel" data-carousel aria-roledescription="carrusel" aria-label="Fotos de la Habitación Triple" tabindex="0">
+            <div class="carousel__viewport">
+              <ul class="carousel__track">
+                <li class="carousel__slide media is-missing" data-label="Vista general" data-name="hab triple.webp"></li>
+              </ul>
+            </div>
+            <span class="badge carousel__label" aria-live="polite">Vista general</span>
+            <div class="carousel__nav">
+              <button class="carousel__btn" type="button" data-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+              <button class="carousel__btn" type="button" data-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+            </div>
+            <div class="carousel__dots"></div>
+          </div>
+          <div class="room__body">
+            <p class="kicker">Para 3 personas</p>
+            <h3 class="room__title">Habitación Triple</h3>
+            <ul class="room__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>Camas para tres personas</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>Baño privado</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg>Desayuno buffet</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>WiFi y TV cable</li>
+            </ul>
+            <p class="room__rate" data-precio-tipo="triple">Tarifa según fechas al reservar</p>
+            <a class="btn btn--primary" data-reservar-tipo="triple" href="https://plataforma.hotelherencia.cl/reservar?tipo=triple">Reservar este tipo</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="rooms__note">El hotel tiene 17 habitaciones con baño privado, en cinco tipos: single, doble, matrimonial, matrimonial + 1 cama y triple. El precio de tus fechas se muestra al reservar.</p>
+    </div>
+  </section>
+
+  <!-- ============ Galería ============ -->
+  <section class="section section--gallery" aria-labelledby="galeria-title">
+    <div class="container">
+      <header class="section-head section-head--sm">
+        <p class="eyebrow">Galería del hotel</p>
+        <h2 class="section-title section-title--sm" id="galeria-title">Espacios comunes de Hotel Herencia</h2>
+        <p class="section-lead section-lead--sm">Recorre recepción, salas interiores y comedor para conocer mejor el ambiente del hotel antes de consultar tu estadía en Chillán.</p>
+      </header>
+
+      <div class="gallery">
+        <figure class="gallery__item gallery__item--main media" data-name="espacio-comun.webp">
+          <img src="assets/img/espacio-comun.webp" alt="Recepción de Hotel Herencia con sofá turquesa" width="1024" height="685" loading="lazy">
+          <figcaption class="badge">Recepción</figcaption>
+        </figure>
+        <figure class="gallery__item media" data-name="espacio-comun-1.webp">
+          <img src="assets/img/espacio-comun-1.webp" alt="Espacio interior con sofá y cojines rojos" width="640" height="428" loading="lazy">
+          <figcaption class="badge">Espacio interior</figcaption>
+        </figure>
+        <figure class="gallery__item media" data-name="espacio-comun-2.webp">
+          <img src="assets/img/espacio-comun-2.webp" alt="Sala interior del hotel con sofá turquesa" width="640" height="428" loading="lazy">
+          <figcaption class="badge">Sala interior</figcaption>
+        </figure>
+        <figure class="gallery__item media" data-name="espacio-comun-3.webp">
+          <img src="assets/img/espacio-comun-3.webp" alt="Comedor de Hotel Herencia" width="640" height="428" loading="lazy">
+          <figcaption class="badge">Comedor</figcaption>
+        </figure>
+        <figure class="gallery__item media" data-name="espacio-comun-4.webp">
+          <img src="assets/img/espacio-comun-4.webp" alt="Área de desayuno del hotel con cocina y barra" width="640" height="428" loading="lazy">
+          <figcaption class="badge">Área de desayuno</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Servicios ============ -->
+  <section class="section section--sand" id="servicios" aria-labelledby="servicios-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Servicios</p>
+        <h2 class="section-title" id="servicios-title">¿Qué servicios tiene Hotel<br> Herencia en Chillán?</h2>
+        <p class="section-lead">Hotel Herencia reúne atributos que suelen definir la elección de un hotel en Chillán: ubicación práctica, desayuno, estacionamiento, WiFi y habitaciones cómodas para descansar o trabajar.</p>
+      </header>
+
+      <ul class="services">
+        <li class="service"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg></span>Desayuno buffet incluido</li>
+        <li class="service"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg></span>WiFi</li>
+        <li class="service"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-car"/></svg></span>Estacionamiento</li>
+        <li class="service"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg></span>Aire acondicionado</li>
+        <li class="service"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-tv"/></svg></span>TV cable</li>
+        <li class="service"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg></span>Baño privado</li>
+        <li class="service"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>Recepción 24 horas</li>
+      </ul>
+
+      <div class="cards cards--3">
+        <article class="card">
+          <p class="kicker">Desayuno + WiFi</p>
+          <h3 class="card__title">Comodidad desde la mañana</h3>
+          <p>Para quienes priorizan una estadía simple, el hotel ofrece desayuno, WiFi y aire acondicionado.</p>
+        </article>
+        <article class="card">
+          <p class="kicker">Ubicación</p>
+          <h3 class="card__title">Cerca del centro y con buena conectividad</h3>
+          <p>La ubicación en Diego de Almagro 751 permite llegar con facilidad al centro de Chillán, a la Plaza de Armas y a la estación de trenes.</p>
+        </article>
+        <article class="card">
+          <p class="kicker">Descanso</p>
+          <h3 class="card__title">Habitaciones para trabajo o pausa</h3>
+          <p>Las habitaciones están pensadas para quienes necesitan una base cómoda en la ciudad, ya sea para una escapada, una visita familiar o una estadía laboral en Chillán.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Ubicación ============ -->
+  <section class="section" id="ubicacion" aria-labelledby="ubicacion-title">
+    <div class="container location">
+      <div class="location__content">
+        <p class="eyebrow">Ubicación</p>
+        <h2 class="section-title" id="ubicacion-title">¿Dónde está Hotel<br> Herencia en Chillán?</h2>
+        <p class="section-lead">Si buscas un hotel en Chillán cerca del centro, nuestra ubicación combina acceso práctico a la Plaza de Armas, conectividad con la estación de trenes y cercanía a servicios para moverte con facilidad por la ciudad.</p>
+
+        <div class="info-card">
+          <p class="info-card__label"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Dirección</p>
+          <p>Calle Diego de Almagro 751, Chillán, Región de Ñuble</p>
+        </div>
+        <div class="info-card">
+          <p class="info-card__label"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Centro y estación</p>
+          <p>Nos encontramos a aproximadamente 1,5 a 1,7 kilómetros de la Plaza de Armas y a 2,8 kilómetros de la estación de trenes de Chillán.</p>
+        </div>
+
+        <a class="btn btn--outline location__maps" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Diego+de+Almagro+751%2C+Chill%C3%A1n%2C+Chile" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+          Abrir en Google Maps
+        </a>
+      </div>
+
+      <figure class="map-card">
+        <a class="map-card__frame" href="https://www.openstreetmap.org/?mlat=-36.59818&amp;mlon=-72.09095#map=16/-36.59818/-72.09095" target="_blank" rel="noopener"
+           aria-label="Ver la ubicación de Hotel Herencia en OpenStreetMap (se abre en una pestaña nueva)">
+          <img src="assets/img/mapa.webp" alt="Mapa de Chillán con la ubicación de Hotel Herencia en Calle Diego de Almagro, cerca de Avenida Argentina" width="745" height="475" loading="lazy">
+        </a>
+        <figcaption>Mapa: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">colaboradores de OpenStreetMap</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ Contacto ============ -->
+  <section class="section section--sand" id="contacto" aria-labelledby="contacto-title">
+    <div class="container contact">
+      <div class="contact__intro">
+        <p class="eyebrow">Consultas generales y grupos</p>
+        <h2 class="section-title" id="contacto-title">Consultas generales,<br> grupos y convenios</h2>
+        <p class="section-lead">Usa este formulario para estadías de grupos (4 o más personas), delegaciones, empresas o consultas generales. Si solo quieres reservar una habitación, usa la <a class="link-soft" href="#booking-bar" data-focus="bb-llegada">barra rápida de fechas</a> arriba para ir directo a la disponibilidad.</p>
+
+        <ul class="contact-cards">
+          <li>
+            <a class="contact-card" href="tel:+56956491501">
+              <span class="contact-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <span><strong>Llamar</strong><span>+56 9 5649 1501</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-card" href="https://wa.me/56956491501" target="_blank" rel="noopener" data-wa="general">
+              <span class="contact-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+              <span><strong>Escribir por WhatsApp</strong><span>Respuesta de recepción</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-card" href="https://www.instagram.com/hotelherencia/" target="_blank" rel="noopener">
+              <span class="contact-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></span>
+              <span><strong>Instagram</strong><span>@hotelherencia</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="form-card">
+        <form class="inquiry contact-form" id="inquiry-form" method="post" action="#contacto" data-formulario-contacto novalidate>
+          <fieldset class="inquiry__group">
+            <legend class="inquiry__legend">Tu estadía</legend>
+            <div class="form-grid form-grid--stay">
+              <div class="field">
+                <label for="checkin">Llegada (opcional)</label>
+                <input class="input" type="date" id="checkin" name="checkin">
+              </div>
+              <div class="field">
+                <label for="checkout">Salida (opcional)</label>
+                <input class="input" type="date" id="checkout" name="checkout">
+              </div>
+              <div class="field">
+                <label for="guests">Huéspedes <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" type="number" id="guests" name="guests" value="2" min="1" max="30" inputmode="numeric" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="inquiry__group">
+            <legend class="inquiry__legend">Tus datos</legend>
+            <div class="field">
+              <label for="name">Nombre completo <span class="req" aria-hidden="true">*</span></label>
+              <input class="input" type="text" id="name" name="name" autocomplete="name" maxlength="200" required minlength="3">
+            </div>
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label for="email">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" type="email" id="email" name="email" autocomplete="email" maxlength="320" inputmode="email" required>
+              </div>
+              <div class="field">
+                <label for="phone">Teléfono <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" inputmode="tel" placeholder="+56 9 1234 5678" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Mensaje o requerimientos <span class="optional">(opcional)</span></label>
+              <textarea class="input" id="message" name="message" rows="4" maxlength="2000" placeholder="Cuéntanos si viajas en familia o algún detalle útil para responder. No escribas RUT, datos de salud ni datos de tarjeta."></textarea>
+            </div>
+          </fieldset>
+
+          <p class="form-note" data-aviso-grupo hidden>Cada habitación recibe hasta 3 personas. Para 4 o más, recepción arma la reserva con varias habitaciones: envía la consulta o <a data-whatsapp-grupo href="https://wa.me/56956491501?text=Hola%2C%20quiero%20consultar%20disponibilidad%20en%20Hotel%20Herencia." target="_blank" rel="noopener noreferrer">escríbenos por WhatsApp</a>.</p>
+
+          <div class="inquiry__actions">
+            <button class="btn btn--primary btn--lg" type="submit">Enviar consulta</button>
+            <a class="btn btn--outline btn--lg" href="#booking-bar" data-focus="bb-llegada">Reservar en línea</a>
+          </div>
+          <p class="inquiry__note">Responderemos a la brevedad. Enviar no confirma la estadía.</p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+
+          <p class="inquiry__privacy" data-aviso-version="2026-11-10-aviso-02">Hotel Herencia usará tu nombre, correo, teléfono, fechas y mensaje para responder esta consulta y, si sigues, para dejar la solicitud de alojamiento. Recepción la revisa: enviar no confirma la estadía. No pedimos RUT, datos de salud ni tarjeta; no los escribas en el mensaje. Google reCAPTCHA puntúa el envío. Lee quién trata tus datos, por cuánto tiempo y cómo pedir acceso o supresión en la <a href="privacidad.html">política de tratamiento</a> (versión 2026-11-10-aviso-02).</p>
+          <p class="recaptcha-aviso">
+            Este sitio está protegido por reCAPTCHA y se aplican la
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> y las
+            <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Condiciones del servicio</a> de Google.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="logo logo--light" href="#top">
+        <img class="logo__leaf" src="assets/img/logo-herencia-hoja.svg" alt="" width="46" height="41" loading="lazy">
+        <span class="logo__text">Hotel Herencia</span>
+      </a>
+      <p>Hotel en Chillán con desayuno buffet, estacionamiento y WiFi, a pasos de Avenida Argentina.</p>
+    </div>
+
+    <div>
+      <h2 class="site-footer__title">Contacto</h2>
+      <ul class="site-footer__list">
+        <li><a href="tel:+56956491501">+56 9 5649 1501</a></li>
+        <li><a href="https://wa.me/56956491501" target="_blank" rel="noopener" data-wa="general">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/hotelherencia/" target="_blank" rel="noopener">@hotelherencia</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="site-footer__title">Dirección</h2>
+      <address>Calle Diego de Almagro 751<br>Chillán, Región de Ñuble<br>Chile</address>
+      <p class="site-footer__hours">Llegada desde las 14:00 · Salida hasta las 12:00</p>
+    </div>
+
+    <nav aria-label="Pie de página">
+      <h2 class="site-footer__title">Explorar</h2>
+      <ul class="site-footer__list">
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="/privacidad.html">Política de tratamiento de datos</a></li>
+        <li><button type="button" class="cookie-link-pie" data-abrir-cookies>Preferencias de cookies</button></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span data-year>2026</span> Hotel Herencia · Operado por Herencia SpA · RUT 76.707.504-9</p>
+  </div>
+</footer>
+
+<aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Preferencias de cookies" hidden>
+  <p class="cookie-banner__titulo">Preferencias de privacidad y cookies</p>
+  <p class="cookie-banner__texto">
+    Usamos cookies esenciales para la seguridad y envío de solicitudes. La analítica opcional solo se activa si la autorizas.
+    Revisa el detalle en nuestra <a href="/privacidad.html#cookies">política de tratamiento de datos</a>.
+  </p>
+  <div class="cookie-banner__acciones">
+    <button type="button" class="btn btn--primary" data-cookie-aceptar>Aceptar todas</button>
+    <button type="button" class="btn btn--ghost" data-cookie-rechazar>Solo esenciales</button>
+    <button type="button" class="btn btn--ghost" data-cookie-abrir-config>Configurar</button>
+  </div>
+  <div class="cookie-banner__config" data-cookie-config hidden>
+    <label class="cookie-banner__opcion">
+      <input type="checkbox" checked disabled>
+      <span>Esenciales (seguridad y formulario, siempre activas)</span>
+    </label>
+    <label class="cookie-banner__opcion">
+      <input type="checkbox" data-cookie-analitica>
+      <span>Analítica opcional (medición de navegación sin datos personales)</span>
+    </label>
+    <button type="button" class="btn btn--primary" data-cookie-guardar>Guardar preferencias</button>
+  </div>
+</aside>
+
+<script src="assets/js/cookies.js" defer></script>
+<script src="assets/js/interacciones.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
 </body>
-
-
 </html>

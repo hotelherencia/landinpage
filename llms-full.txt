@@ -14,7 +14,7 @@ Nota: este archivo resume hechos publicados en el sitio oficial. No es una seña
 ## Habitaciones
 
 - El hotel tiene 17 habitaciones, cada una con baño privado.
-- En el sitio se muestran dos tipos: Habitación Doble Pequeña (dos camas individuales) y Habitación con Cama Grande (cama grande, veladores laterales, clóset y baño).
+- En el sitio se muestran cinco tipos: Single (una cama), Doble (dos camas individuales), Matrimonial (cama matrimonial), Matrimonial + 1 cama (cama matrimonial y una individual) y Triple (camas para tres personas).
 - Cada habitación recibe hasta 3 personas. Si viajan 4 o más, recepción arma la estadía con varias habitaciones.
 - No se publican habitaciones familiares como un tipo de inventario, ni capacidad superior a 3 en una sola habitación.
 
